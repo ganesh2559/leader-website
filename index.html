@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>आमदार श्री.महेंद्र सदाशिव थोरवे
+</title>
+  <link rel="stylesheet" href="style.css">
+  
+
+</head>
+<body>
+
+  <header>
+    <h1> श्री.महेंद्र सदाशिव थोरवे
+    </h1>
+    <h4>आमदार कर्जत-खालापूर विधानसभा मतदारसंघ
+
+    </h4>
+    <nav>
+      <div class="nav-container">
+        <div class="nav-logo" onclick="openLogoPopup()">
+          <img src="images/logo.png" alt="Logo">
+        </div>
+        
+        <div class="hamburger" onclick="toggleMenu()">☰</div>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#history">इतिहास</a></li>
+          <li><a href="#struggle">संघर्ष</a></li>
+          <li><a href="#achievements">यश</a></li>
+          <li><a href="#journey">राजकीय प्रवास</a></li>
+          <li><a href="#work">कार्य</a></li>
+          <li><a href="#development">विकासकामे</a></li>
+          <li><a href="#social">सामाजिक कार्य</a></li>
+          <li><a href="#complaint">समस्या</a></li>
+          <li><a href="#contact">संपर्क</a></li>
+        </ul>
+      </div>
+    </nav>
+    
+    
+    
+  </header>
+
+  <section id="history">
+    <h2>इतिहास</h2>
+    <p>नेताजींचा जन्म, शिक्षण व बालपण यांचा इतिहास येथे लिहा...</p>
+  </section>
+
+  <section id="struggle">
+    <h2>संघर्ष</h2>
+    <p>नेताजींनी केलेले संघर्ष आणि लढ्यांचे वर्णन...</p>
+  </section>
+
+  <section id="achievements">
+    <h2>यश</h2>
+    <p>नेताजींची महत्त्वाची राजकीय व सामाजिक यशोगाथा...</p>
+  </section>
+
+  <section id="journey">
+    <h2>राजकीय प्रवास</h2>
+    <p>त्यांचा राजकीय प्रवास, निवडणुका, पक्षबदल इत्यादी...</p>
+  </section>
+
+  <section id="work">
+    <h2>जनतेसाठी कार्य</h2>
+    <p>नेताजींनी जनतेसाठी हाती घेतलेली कामे...</p>
+  </section>
+
+  <section id="development" class="development-section">
+  <h2>विकास कामे (Development Work)</h2>
+    <div class="development-gallery">
+  
+      <!-- Development Card -->
+      <div class="dev-card" onclick="openPopup('images/vitthal.jpg', 'रस्त्याचे डांबरीकरण', '२० मार्च २०२५', '₹२,५०,०००', 'शिरूर, पुणे')">
+        <img src="images/vitthal.jpg" alt="रस्त्याचे काम">
+        <p><strong>रस्त्याचे डांबरीकरण</strong></p>
+      </div>
+  
+      <div class="dev-card" onclick="openPopup('images/vitthal.jpg', 'नवीन पाण्याची टाकी', '५ एप्रिल २०२५', '₹१,२०,०००', 'माळवाडी, अहमदनगर')">
+        <img src="images/vitthal.jpg" alt="पाण्याची टाकी">
+        <p><strong>नवीन पाण्याची टाकी</strong></p>
+      </div>
+  
+    </div>
+  
+    <!-- Popup Viewer -->
+    <!-- Popup Viewer -->
+<div id="popup" class="popup">
+  <div class="popup-content">
+    <span class="close-btn" onclick="closePopup()">&times;</span>
+    <img id="popup-img" src="" alt="Popup Image">
+    <div class="popup-details">
+      <p><strong>कामाचे वर्णन:</strong> <span id="popup-desc"></span></p>
+      <p><strong>दिनांक:</strong> <span id="popup-date"></span></p>
+      <p><strong>खर्च:</strong> <span id="popup-amount"></span></p>
+      <p><strong>स्थान:</strong> <span id="popup-location"></span></p>
+    </div>
+  </div>
+</div>
+
+  
+
+  <section id="social">
+    <h2>सामाजिक कार्य</h2>
+    <p>नेताजींचे समाजहितासाठी चालवलेले उपक्रम...</p>
+  </section>
+
+  <section id="complaint">
+    <h2>समस्या
+        नोंदवा</h2>
+    <iframe src="https://docs.google.com/forms/d/1spDL6dkbiffIrx9B3yJCtidTZJ5cHFNzHf548F0eqSY/viewform?pli=1&pli=1&edit_requested=true" width="100%" height="800" frameborder="0" marginheight="0" marginwidth="0">लोड होत आहे…</iframe>
+  </section>
+  
+
+  <section id="contact">
+    <h2>संपर्क</h2>
+    <p>फोन: ९८XXXXXXXX | ईमेल: leader@email.com</p>
+  </section>
+
+  <footer>
+    <p>© 2025 नेताजी | सर्व हक्क राखीव</p>
+  </footer>
+
+  <script>
+    function openPopup(img, desc, date, amount, location) {
+      document.getElementById("popup-img").src = img;
+      document.getElementById("popup-desc").textContent = desc;
+      document.getElementById("popup-date").textContent = date;
+      document.getElementById("popup-amount").textContent = amount;
+      document.getElementById("popup-location").textContent = location;
+      document.getElementById("popup").style.display = "block";
+    }
+  
+    function closePopup() {
+      document.getElementById("popup").style.display = "none";
+    }
+  </script>
+  <script>
+    function toggleMenu() {
+      document.getElementById('navLinks').classList.toggle('active');
+    }
+  </script>
+
+  <script>
+    function openLogoPopup() {
+      document.getElementById('logoPopup').style.display = 'block';
+    }
+  
+    function closeLogoPopup() {
+      document.getElementById('logoPopup').style.display = 'none';
+    }
+  </script>
+  
+  <div id="logoPopup" class="popup">
+    <div class="popup-content">
+      <span class="close-btn" onclick="closeLogoPopup()">&times;</span>
+      <img src="images/logo.png" alt="Logo Large" class="popup-logo">
+    </div>
+  </div>
+  
+  
+  
+
+</body>
+</html>
